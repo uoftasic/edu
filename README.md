@@ -43,3 +43,4 @@ In the GitHub repo, **Settings → Pages → Build and deployment → Source** m
 
 - Shared student workspace: https://github.com/uoftasic/workspace
 - Course and lab template: https://uoftasic.com/course-template/
+- Moving the courses to a new iic-osic-tools image (for maintainers; not on the site): [`maintainers/image-uplift.md`](maintainers/image-uplift.md)

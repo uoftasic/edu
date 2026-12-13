@@ -1,0 +1,15 @@
+# References to another image that check_image_pins.py should not count as
+# stale. One entry per line: repository, path glob, and optionally the tag or
+# digest prefix the entry covers. Add an entry only for a line a person has
+# read and decided to keep, and say why in a comment.
+
+# The vendored plugin is git archive output of a klayout-magic-pcells tag.
+# Its pins are checked in that repository when the release is cut; its design
+# notes name the images of earlier releases on purpose.
+workspace        klayout/salt/klayout-magic-pcells/*
+
+# Released changelog entries describe the release they belong to.
+asic-workspace   CHANGELOG.md
+# Tag-parsing examples and test fixtures; any tag would do.
+asic-workspace   src/runtimes/appleContainerRuntime.ts   2026.08
+asic-workspace   test/unit/*.test.ts                      2026.08
